@@ -30,6 +30,7 @@ from .group_chat_creator import GroupChatCreator
 from .human_simulator import HumanSimulator
 from .react_chat import ReActChat
 from .router import Router
+from .time_series_analysis import TimeSeriesAnalysisAgent, init_agent_service, app_gui
 from .tir_agent import TIRMathAgent
 from .user_agent import UserAgent
 from .virtual_memory_agent import VirtualMemoryAgent
@@ -56,4 +57,7 @@ __all__ = [
     'VirtualMemoryAgent',
     'DialogueRetrievalAgent',
     'TIRMathAgent',
+    'TimeSeriesAnalysisAgent',
+    'init_agent_service',
+    'app_gui',
 ]
